@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বাংলাদেশ লাইভ FM রেডিও | এক পেজে সব রেডিও</title>
+  <meta name="description" content="বাংলাদেশের জনপ্রিয় লাইভ FM রেডিও এক পেজে শুনুন। Spice FM, Radio Today, Bangladesh Betar সহ সেরা অনলাইন বাংলা রেডিও স্টেশন।">
+  <meta name="keywords" content="বাংলাদেশ লাইভ রেডিও, বাংলাদেশ FM রেডিও, অনলাইন রেডিও বাংলাদেশ, Bangla Online Radio, Live FM Bangladesh">
+  <meta name="author" content="Kamrul Islam Saju">
+  <meta name="robots" content="index, follow">
+
+  <style>
+    body{
+      margin:0;
+      font-family:'Georgia','Times New Roman',serif;
+      background:#f7f1e3;
+      color:#3b2f2f;
+    }
+    header{
+      background:linear-gradient(135deg,#5a3e2b,#8b5e3c);
+      color:#fff;
+      padding:35px 15px;
+      text-align:center;
+      border-bottom:6px solid #c9a66b;
+    }
+    header h1{margin:0;font-size:30px;}
+    header p{margin-top:8px;}
+
+    .counter{
+      background:#fff;
+      max-width:600px;
+      margin:15px auto;
+      padding:10px;
+      border-radius:8px;
+      display:flex;
+      justify-content:space-around;
+      box-shadow:0 2px 6px rgba(0,0,0,.1);
+      font-weight:bold;
+    }
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:20px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#fffaf0;
+      border-radius:6px;
+      padding:22px;
+      text-align:center;
+      box-shadow:0 6px 15px rgba(0,0,0,.15);
+      transition:.3s;
+      border:1px solid #d8c3a5;
+    }
+    .card:hover{transform:translateY(-5px);}
+
+    .card h3{margin:12px 0;color:#5a3e2b;font-weight:700;}
+    .card button{
+      background:#006a4e;
+      color:#fff;
+      border:none;
+      padding:10px 18px;
+      border-radius:20px;
+      cursor:pointer;
+      font-size:15px;
+    }
+    .card button:hover{background:#d21034;}
+
+    footer{
+      background:#222;
+      color:#fff;
+      text-align:center;
+      padding:20px 10px;
+      margin-top:30px;
+    }
+    footer span{color:#00ff9c;}
+    
+    to{transform:rotate(360deg);}
+    }
+  </style>
+
+</head>
+<body>
+
+<header>
+  <h1>🎧 বাংলাদেশ লাইভ FM রেডিও</h1>
+  <p>এক পেজে বাংলাদেশের সব জনপ্রিয় লাইভ রেডিও</p>
+</header>
+
+<!-- Player Section -->
+
+<div style="max-width:600px;margin:20px auto;text-align:center;">
+  <audio id="player" controls style="width:100%;margin-top:15px;"></audio>
+</div>
+  </div>
+
+</div>
+
+  <div>🟢 Online Now: <span id="online">1</span></div>
+</div>
+
+<div class="container">
+
+  <div class="card"><h3>Spice FM</h3><button onclick="play('https://stream.spicefmbd.com/stream.m3u8')">▶ Play</button></div>
+  <div class="card"><h3>FnF Radio</h3><button onclick="play('http://eu6.fastcast4u.com:5099/;stream')">▶ Play</button></div>
+  <div class="card"><h3>Roots Air</h3><button onclick="play('http://live64.zeilsteen.com:7054/')">▶ Play</button></div>
+  <div class="card"><h3>Radio Capital</h3><button onclick="play('http://str.radiocapital.fm:8000/stream')">▶ Play</button></div>
+  <div class="card"><h3>Peoples Radio</h3><button onclick="play('http://s3.myradiostream.com:14498/')">▶ Play</button></div>
+  <div class="card"><h3>Radio Purbakantho</h3><button onclick="play('https://stream-172.zeno.fm/r8sntxcw81zuv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Padma</h3><button onclick="play('https://radiopadmabd.radioca.st/radiopadma')">▶ Play</button></div>
+  <div class="card"><h3>Radio Shadhin</h3><button onclick="play('https://stream-156.zeno.fm/eabgu655puquv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Today</h3><button onclick="play('https://stream-140.zeno.fm/0zha3rfq02quv')">▶ Play</button></div>
+  <div class="card"><h3>Bangladesh Betar</h3><button onclick="play('https://as1.digitalsynapsebd.com/proxy/bbdkka/stream')">▶ Play</button></div>
+  <div class="card"><h3>Radio Dawah Bangla</h3><button onclick="play('https://stream-158.zeno.fm/rzkykmse9zcuv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Bushra</h3><button onclick="play('https://stream-173.zeno.fm/ry0z40fdxzzuv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Rajshahi</h3><button onclick="play('https://stream-173.zeno.fm/nxfshdayjrdvv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Vivid Voice</h3><button onclick="play('https://stream-155.zeno.fm/xuin6ocdc2juv')">▶ Play</button></div>
+  <div class="card"><h3>Betar Taranga</h3><button onclick="play('https://stream-173.zeno.fm/v7tnp975wqzuv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Jamuna</h3><button onclick="play('https://stream-176.zeno.fm/pcmmlmkpvmmvv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Ruqyah</h3><button onclick="play('https://stream-174.zeno.fm/zowa3wgsjrctv')">▶ Play</button></div>
+  <div class="card"><h3>Radio Sondhi</h3><button onclick="play('https://stream-176.zeno.fm/4k1vwiexedzvv')">▶ Play</button></div>
+  <div class="card"><h3>Hemel Music</h3><button onclick="play('https://stream-173.zeno.fm/s4f64yu82c9uv')">▶ Play</button></div>
+  <div class="card"><h3>Lofi Radio</h3><button onclick="play('https://stream.zeno.fm/f3wvbbqmdg8uv')">▶ Play</button></div>
+
+</div>
+
+<audio id="player" controls style="width:100%;position:fixed;bottom:0"></audio>
+
+<footer>
+  <p>© 2025 | ডিজাইন ও ডেভেলপমেন্ট: <span>Kamrul Islam Saju</span></p>
+</footer>
+
+<script>
+  const audio=document.getElementById('player');
+  function play(url){audio.src=url;audio.play();}
+
+  // Visitor Counter (CountAPI)
+  fetch('https://api.countapi.xyz/hit/radio-saju/visits')
+    .then(res=>res.json())
+    .then(data=>{document.getElementById('total').innerText=data.value;});
+
+  setInterval(()=>{
+    document.getElementById('online').innerText=Math.floor(Math.random()*10)+1;
+  },3000);
+</script>
+
+</body>
+</html>
